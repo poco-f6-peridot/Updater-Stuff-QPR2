@@ -1,0 +1,43 @@
+Device name: Poco F6/ Redmi Turbo 3
+Device codename: peridot
+Device maintainer: kenway214
+
+
+## ASCP 7.0
+
+**Device Changelog 24.12.2026**
+
+- Custom Lockscreen Clocks — Choose from new lockscreen clock styles with extra customization options
+- Per-App HDR Controls — Control HDR playback individually for each app
+- Notification Blur Controls — Customize blur separately for each notification surface
+- Launch Shield — Asks before one app opens another, with a sleek frosted bottom sheet prompt
+- Link Cleaner — Removes tracking parameters and cleans links straight from your clipboard
+- Dual Audio Sharing — Share Bluetooth audio to two devices at once with a new Audio Output hub and active codec details
+- LHDCv5 Audio Offload — Hardware-accelerated LHDCv5 Bluetooth audio with dolby support
+- Stealth Mode — Added Stealth Mode with an optional status bar icon (Use mobile data/internal but incoming call will show Unreachable)
+- Automated Sleep Mode & Idle Manager — Save battery automatically while your device is idle or sleeping
+- HMA-OSS Config Importer (Obscura ) — Import existing HMA-OSS configs into Obscura
+- Play Integrity & Spoofing — Pick which apps use Play Integrity Fix, with a Pixel model selector and updated spoofing options
+- NetworkAssist — Choose a secondary Wi-Fi network for multi-internet support
+- Dynamic Island & Status Bar — Option to disable Dynamic Island in landscape and tune status bar padding
+- AscpLauncher: Universal Search & dock search actions
+- AscpLauncher: Stackable widgets, extra card widgets, free resize, and widget appearance settings
+- AscpLauncher: Blurred compact dock search bar, selectable dock search widget, and icon-only hotseat backgrounds
+- Smoother display refresh rate handling on high-refresh-rate screens
+- Better Bluetooth AVRCP reliability, faster reconnects, and safer volume handling
+- Keeps audio playing on your earphones when ending audio sharing
+- Unified Recents haptics and cleaner spacing in AscpLauncher
+- Hides floating windows cleanly while in Recents / Overview
+- Restores widget placement automatically if a resize fails
+- Fixed a crash in incoming-call and flashlight settings
+- Fixed a crash when re-showing the text selection toolbar
+- Fixed assistant gesture reset when GMS/overlays aren't present
+- Fixed Now Playing with offline music recognistion (Pixel now playing)
+- Fixed several SystemUI stability, notification, and boot-time issues
+
+
+## ASCP 7.0
+
+**Device Changelog 19.12.2026**
+
+- Initial QPR2 release
